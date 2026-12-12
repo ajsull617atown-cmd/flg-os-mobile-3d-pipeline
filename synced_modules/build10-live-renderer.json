@@ -1,0 +1,19 @@
+{
+  "build": "FLG-OS Build 10 Live Vulkan Game Window",
+  "created": 1796368004.005226,
+  "renderer_source": "flg-vulkan-forge/renderer/flg_live_game.cpp",
+  "build_status": "dependencies-missing",
+  "build_log": "",
+  "compiler": "/data/data/com.termux/files/usr/bin/clang++",
+  "glslang_validator": "/data/data/com.termux/files/usr/bin/glslangValidator",
+  "sdl_header": null,
+  "vulkan_header": "/data/data/com.termux/files/usr/include/vulkan/vulkan.h",
+  "render_loop": "implemented",
+  "swapchain": "implemented_in_source",
+  "scene_pipeline": "clear_color_smoke_test",
+  "shader_files": [
+    "flg_live.vert",
+    "flg_live.frag"
+  ],
+  "note": "This stage presents a Vulkan swapchain and clear-color scene. Triangle pipeline integration is the next renderer stage."
+}

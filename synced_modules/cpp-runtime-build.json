@@ -1,0 +1,8 @@
+{
+  "compiler": "/data/data/com.termux/files/usr/bin/clang++",
+  "header": "/data/data/com.termux/files/usr/include/vulkan/vulkan.h",
+  "compiled": false,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "ld.lld: error: undefined symbol: vkCreateInstance\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n\nld.lld: error: undefined symbol: vkEnumeratePhysicalDevices\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n\nld.lld: error: undefined symbol: vkGetPhysicalDeviceProperties\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n\nld.lld: error: undefined symbol: vkGetPhysicalDeviceQueueFamilyProperties\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\n\nld.lld: error: undefined symbol: vkDestroyInstance\n>>> referenced by flg_vulkan_runtime.cpp\n>>>               /data/data/com.termux/files/usr/tmp/flg_vulkan_runtime-f44ca0.o:(flg::discoverDevice())\nclang++: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+}

@@ -1,0 +1,15 @@
+{
+  "engine": "FLG-SOFTWARE-FANS-COOLING",
+  "version": "1.0",
+  "timestamp": 1794469187.2260232,
+  "policy": {
+    "active_screen": "unknown",
+    "active_game": false,
+    "thermal_level": "unknown",
+    "background_workers": 0,
+    "allow_new_gpu_work": false,
+    "recommended_fps": 20,
+    "pause_nonessential_jobs": true
+  },
+  "services": {}
+}

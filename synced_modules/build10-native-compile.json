@@ -1,0 +1,7 @@
+{
+  "build": "FLG-OS Build 10",
+  "component": "SDL2 Vulkan native renderer",
+  "status": "compiled-and-validated",
+  "binary": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/renderer/flg_live_game",
+  "timestamp": 1796368171.6123006
+}

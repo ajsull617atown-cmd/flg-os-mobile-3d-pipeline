@@ -1,0 +1,20 @@
+{
+  "tools": {
+    "clang++": "/data/data/com.termux/files/usr/bin/clang++",
+    "g++": "/data/data/com.termux/files/usr/bin/g++",
+    "cmake": "/data/data/com.termux/files/usr/bin/cmake",
+    "ninja": "/data/data/com.termux/files/usr/bin/ninja",
+    "pkg-config": "/data/data/com.termux/files/usr/bin/pkg-config",
+    "vulkaninfo": "/data/data/com.termux/files/usr/bin/vulkaninfo",
+    "glslangValidator": "/data/data/com.termux/files/usr/bin/glslangValidator",
+    "glslc": "/data/data/com.termux/files/usr/bin/glslc",
+    "spirv-val": "/data/data/com.termux/files/usr/bin/spirv-val"
+  },
+  "packages": {
+    "vulkan": "1.4.354",
+    "sdl2": null,
+    "sdl3": null
+  },
+  "vulkan_header": "/data/data/com.termux/files/usr/include/vulkan/vulkan.h",
+  "vulkan_library": "/data/data/com.termux/files/usr/lib/libvulkan.so"
+}

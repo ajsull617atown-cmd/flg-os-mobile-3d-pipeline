@@ -1,0 +1,146 @@
+{
+  "engine": "FLG-MULTI-ZONE-THERMAL",
+  "version": "9.0",
+  "updated": 1796362635.7371886,
+  "thermal_level": "warm",
+  "level": "warm",
+  "status": "warm",
+  "source": "android_sysfs_multi_zone",
+  "sensor_count": 64,
+  "domains": {
+    "cpu": {
+      "temperature_c": 58.9,
+      "level": "warm",
+      "hottest_sensor": "cpu-1-3-step",
+      "sensor_count": 28,
+      "trend": {
+        "celsius_per_minute": 0.216,
+        "projected_5min_c": 59.98,
+        "direction": "rising"
+      },
+      "predicted_level": "warm"
+    },
+    "skin": {
+      "temperature_c": 36.0,
+      "level": "normal",
+      "hottest_sensor": "modem-skin-usr",
+      "sensor_count": 1,
+      "trend": {
+        "celsius_per_minute": 0.104,
+        "projected_5min_c": 36.52,
+        "direction": "stable"
+      },
+      "predicted_level": "normal"
+    },
+    "gpu": {
+      "temperature_c": 41.8,
+      "level": "normal",
+      "hottest_sensor": "gpuss-1-usr",
+      "sensor_count": 3,
+      "trend": {
+        "celsius_per_minute": 0.132,
+        "projected_5min_c": 42.46,
+        "direction": "stable"
+      },
+      "predicted_level": "normal"
+    },
+    "video": {
+      "temperature_c": 42.6,
+      "level": "normal",
+      "hottest_sensor": "video-step",
+      "sensor_count": 2,
+      "trend": {
+        "celsius_per_minute": 0.094,
+        "projected_5min_c": 43.07,
+        "direction": "stable"
+      },
+      "predicted_level": "normal"
+    },
+    "modem": {
+      "temperature_c": 38.0,
+      "level": "normal",
+      "hottest_sensor": "modem-lte-sub6-pa1",
+      "sensor_count": 6,
+      "trend": {
+        "celsius_per_minute": 0.174,
+        "projected_5min_c": 38.87,
+        "direction": "rising"
+      },
+      "predicted_level": "normal"
+    },
+    "battery": {
+      "temperature_c": 32.8,
+      "level": "normal",
+      "hottest_sensor": "battery",
+      "sensor_count": 1,
+      "trend": {
+        "celsius_per_minute": 0.077,
+        "projected_5min_c": 33.18,
+        "direction": "stable"
+      },
+      "predicted_level": "normal"
+    },
+    "npu": {
+      "temperature_c": 40.7,
+      "level": "normal",
+      "hottest_sensor": "npu-step",
+      "sensor_count": 2,
+      "trend": {
+        "celsius_per_minute": 0.15,
+        "projected_5min_c": 41.45,
+        "direction": "stable"
+      },
+      "predicted_level": "normal"
+    }
+  },
+  "hottest_domains": [
+    {
+      "domain": "cpu",
+      "temperature_c": 58.9,
+      "level": "warm",
+      "sensor": "cpu-1-3-step"
+    },
+    {
+      "domain": "video",
+      "temperature_c": 42.6,
+      "level": "normal",
+      "sensor": "video-step"
+    },
+    {
+      "domain": "gpu",
+      "temperature_c": 41.8,
+      "level": "normal",
+      "sensor": "gpuss-1-usr"
+    },
+    {
+      "domain": "npu",
+      "temperature_c": 40.7,
+      "level": "normal",
+      "sensor": "npu-step"
+    },
+    {
+      "domain": "modem",
+      "temperature_c": 38.0,
+      "level": "normal",
+      "sensor": "modem-lte-sub6-pa1"
+    },
+    {
+      "domain": "skin",
+      "temperature_c": 36.0,
+      "level": "normal",
+      "sensor": "modem-skin-usr"
+    },
+    {
+      "domain": "battery",
+      "temperature_c": 32.8,
+      "level": "normal",
+      "sensor": "battery"
+    }
+  ],
+  "reading": {
+    "status": "warm",
+    "thermal_level": "warm",
+    "sensor_count": 64,
+    "max_c": 58.9
+  }
+}

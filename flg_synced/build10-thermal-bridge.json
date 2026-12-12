@@ -1,0 +1,219 @@
+{
+  "created": 1796366843.2778397,
+  "temperature_c": 58.9,
+  "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+  "sensor_count": 42,
+  "sensors": [
+    {
+      "temperature_c": 58.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 41.8,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 42.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 32.8,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 40.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 58.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 42.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 41.8,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 40.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 32.8,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/thermal/thermal-state.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 52.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 39.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 30.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.4,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 52.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 39.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.4,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 30.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 52.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 39.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 30.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.4,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 52.7,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 39.9,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 38.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 36.4,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 33.0,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    },
+    {
+      "temperature_c": 30.6,
+      "source": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-unified/build6-report.json",
+      "field": "temperature_c"
+    }
+  ],
+  "status": "available"
+}

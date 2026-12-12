@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": 1794469589.138231,
+    "domains": {
+      "cpu": 65.1,
+      "skin": 36.0,
+      "gpu": 41.8,
+      "video": 43.8,
+      "modem": 37.0,
+      "battery": 31.6,
+      "npu": 39.9
+    }
+  },
+  {
+    "timestamp": 1796359770.6076438,
+    "domains": {
+      "cpu": 46.5,
+      "skin": 37.0,
+      "gpu": 41.5,
+      "video": 43.0,
+      "modem": 38.0,
+      "battery": 35.5,
+      "npu": 39.9
+    }
+  },
+  {
+    "timestamp": 1796360910.5398862,
+    "domains": {
+      "cpu": 54.3,
+      "skin": 33.0,
+      "gpu": 38.4,
+      "video": 40.3,
+      "modem": 33.0,
+      "battery": 30.6,
+      "npu": 36.4
+    }
+  },
+  {
+    "timestamp": 1796360910.9533815,
+    "domains": {
+      "cpu": 52.7,
+      "skin": 33.0,
+      "gpu": 38.0,
+      "video": 39.9,
+      "modem": 33.0,
+      "battery": 30.6,
+      "npu": 36.4
+    }
+  },
+  {
+    "timestamp": 1796362635.3422382,
+    "domains": {
+      "cpu": 61.6,
+      "skin": 36.0,
+      "gpu": 42.2,
+      "video": 43.8,
+      "modem": 38.0,
+      "battery": 32.8,
+      "npu": 41.1
+    }
+  },
+  {
+    "timestamp": 1796362635.7371886,
+    "domains": {
+      "cpu": 58.9,
+      "skin": 36.0,
+      "gpu": 41.8,
+      "video": 42.6,
+      "modem": 38.0,
+      "battery": 32.8,
+      "npu": 40.7
+    }
+  }
+]

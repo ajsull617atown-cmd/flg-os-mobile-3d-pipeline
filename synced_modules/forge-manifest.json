@@ -1,0 +1,26 @@
+{
+  "name": "FLG Vulkan Game Forge",
+  "build": 8,
+  "target": "Android Termux",
+  "gpu": "Turnip Adreno 650",
+  "api": "Vulkan",
+  "shader_language": "GLSL 450",
+  "features": [
+    "shader-source-management",
+    "SPIR-V-compilation",
+    "SPIR-V-validation",
+    "quality-and-mobile-materials",
+    "procedural-environment",
+    "compute-particle-update",
+    "shader-version-vault",
+    "performance-learning",
+    "thermal-aware-experiment-scoring"
+  ],
+  "entrypoints": {
+    "compile": "tools/shader_forge.py compile",
+    "learn": "tools/shader_forge.py learn",
+    "status": "tools/shader_forge.py status",
+    "snapshot": "tools/shader_experiment.py snapshot NAME",
+    "restore": "tools/shader_experiment.py restore NAME"
+  }
+}

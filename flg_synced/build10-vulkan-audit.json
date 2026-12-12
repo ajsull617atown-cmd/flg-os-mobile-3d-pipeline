@@ -1,0 +1,55 @@
+{
+  "build": "10",
+  "timestamp": "2026-12-04 02:29:56",
+  "checks": {
+    "renderer": {
+      "exists": true,
+      "bytes": 23184,
+      "patterns": {
+        "draw_call": true,
+        "old_triangle_draw": true,
+        "scene_draw": false,
+        "depth_test": false,
+        "depth_attachment": false,
+        "vertex_input": true,
+        "shader_load": true
+      }
+    },
+    "vertex_shader": {
+      "exists": true,
+      "bytes": 5525,
+      "patterns": {
+        "main": true,
+        "vertex_index": true,
+        "instance_index": true,
+        "cube_vertices": true,
+        "projection": true
+      }
+    },
+    "fragment_shader": {
+      "exists": true,
+      "bytes": 140,
+      "patterns": {
+        "main": true,
+        "color_output": true
+      }
+    }
+  },
+  "artifacts": {
+    "renderer_binary": {
+      "exists": true,
+      "bytes": 72656,
+      "mtime": 1796368171.5293612
+    },
+    "vertex_spirv": {
+      "exists": true,
+      "bytes": 1540,
+      "mtime": 1796368168.821361
+    },
+    "fragment_spirv": {
+      "exists": true,
+      "bytes": 496,
+      "mtime": 1796368168.9573612
+    }
+  }
+}

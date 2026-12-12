@@ -1,0 +1,33 @@
+{
+  "project": "FLG-OS",
+  "forge_build": 8,
+  "root": "/data/data/com.termux/files/home/FLG-OS",
+  "device": "Android / Termux",
+  "target_gpu": "Turnip Adreno 650",
+  "tools": {
+    "vulkaninfo": "/data/data/com.termux/files/usr/bin/vulkaninfo",
+    "vkcube": "/data/data/com.termux/files/usr/bin/vkcube",
+    "glslangValidator": "/data/data/com.termux/files/usr/bin/glslangValidator",
+    "glslc": "/data/data/com.termux/files/usr/bin/glslc",
+    "spirv-val": "/data/data/com.termux/files/usr/bin/spirv-val",
+    "spirv-opt": "/data/data/com.termux/files/usr/bin/spirv-opt",
+    "spirv-dis": "/data/data/com.termux/files/usr/bin/spirv-dis",
+    "cmake": "/data/data/com.termux/files/usr/bin/cmake",
+    "ninja": "/data/data/com.termux/files/usr/bin/ninja",
+    "clang": "/data/data/com.termux/files/usr/bin/clang",
+    "g++": "/data/data/com.termux/files/usr/bin/g++",
+    "pkg-config": "/data/data/com.termux/files/usr/bin/pkg-config"
+  },
+  "vulkan_summary": "==========\nVULKANINFO\n==========\n\nVulkan Instance Version: 1.4.354\n\n\nInstance Extensions: count = 25\n-------------------------------\nVK_EXT_acquire_drm_display             : extension revision 1\nVK_EXT_acquire_xlib_display            : extension revision 1\nVK_EXT_debug_report                    : extension revision 10\nVK_EXT_debug_utils                     : extension revision 2\nVK_EXT_direct_mode_display             : extension revision 1\nVK_EXT_display_surface_counter         : extension revision 1\nVK_EXT_headless_surface                : extension revision 1\nVK_EXT_surface_maintenance1            : extension revision 1\nVK_EXT_swapchain_colorspace            : extension revision 5\nVK_KHR_device_group_creation           : extension revision 1\nVK_KHR_display                         : extension revision 23\nVK_KHR_external_fence_capabilities     : extension revision 1\nVK_KHR_external_memory_capabilities    : extension revision 1\nVK_KHR_external_semaphore_capabilities : extension revision 1\nVK_KHR_get_display_properties2         : extension revision 1\nVK_KHR_get_physical_device_properties2 : extension revision 2\nVK_KHR_get_surface_capabilities2       : extension revision 1\nVK_KHR_portability_enumeration         : extension revision 1\nVK_KHR_surface                         : extension revision 25\nVK_KHR_surface_maintenance1            : extension revision 1\nVK_KHR_surface_protected_capabilities  : extension revision 1\nVK_KHR_wayland_surface                 : extension revision 6\nVK_KHR_xcb_surface                     : extension revision 6\nVK_KHR_xlib_surface                    : extension revision 6\nVK_LUNARG_direct_driver_loading        : extension revision 1\n\nInstance Layers:\n----------------\n\nDevices:\n========\nGPU0:\n\tapiVersion         = 1.3.335\n\tdriverVersion      = 26.0.6\n\tvendorID           = 0x5143\n\tdeviceID           = 0x6050002\n\tdeviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU\n\tdeviceName         = Turnip Adreno (TM) 650\n\tdriverID           = DRIVER_ID_MESA_TURNIP\n\tdriverName         = turnip Mesa driver\n\tdriverInfo         = Mesa 26.0.6\n\tconformanceVersion = 1.2.7.1\n\tdeviceUUID         = 91d356f6-9667-d5ab-ba50-f1ef4a6826ce\n\tdriverUUID         = 9f34bcc0-96d4-b6c4-5010-ea16c686a97b\n'DISPLAY' environment variable not set... skipping surface info",
+  "existing_graphics_files": [
+    "/data/data/com.termux/files/home/FLG-OS/flg-forge/runtime/android/host/CMakeLists.txt",
+    "/data/data/com.termux/files/home/FLG-OS/flg-forge/runtime/android/host/frame/CMakeLists.txt",
+    "/data/data/com.termux/files/home/FLG-OS/flg-forge/runtime/android/host/swapchain/CMakeLists.txt",
+    "/data/data/com.termux/files/home/FLG-OS/flg-forge/runtime/vulkan/shaders/basic.frag",
+    "/data/data/com.termux/files/home/FLG-OS/flg-forge/runtime/vulkan/shaders/basic.vert",
+    "/data/data/com.termux/files/home/FLG-OS/tools/lve/shaders/simple_shader.frag",
+    "/data/data/com.termux/files/home/FLG-OS/tools/lve/shaders/simple_shader.frag.spv",
+    "/data/data/com.termux/files/home/FLG-OS/tools/lve/shaders/simple_shader.vert",
+    "/data/data/com.termux/files/home/FLG-OS/tools/lve/shaders/simple_shader.vert.spv"
+  ]
+}

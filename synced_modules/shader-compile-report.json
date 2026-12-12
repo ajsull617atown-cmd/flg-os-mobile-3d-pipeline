@@ -1,0 +1,74 @@
+{
+  "created": 1796366232.2678537,
+  "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+  "compiled": 5,
+  "failed": 0,
+  "unavailable": 0,
+  "results": [
+    {
+      "source": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/environment.frag",
+      "output": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-vulkan/shader-vault/environment.frag.spv",
+      "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+      "compile_seconds": 0.164586,
+      "returncode": 0,
+      "status": "compiled",
+      "stdout": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/environment.frag\n",
+      "stderr": "",
+      "sha256": "eb412e6124b5db7ce1b94c5a368c080e3c1bf2670cc6e68cac8ea15656e6fbf1",
+      "spirv_validation": "passed",
+      "spirv_validation_output": ""
+    },
+    {
+      "source": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_mobile.frag",
+      "output": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-vulkan/shader-vault/game_mobile.frag.spv",
+      "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+      "compile_seconds": 0.137007,
+      "returncode": 0,
+      "status": "compiled",
+      "stdout": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_mobile.frag\n",
+      "stderr": "",
+      "sha256": "b5c240178fb4dabeea28a9395177bc34c2492f680d6c69acf9e57db15485a9f1",
+      "spirv_validation": "passed",
+      "spirv_validation_output": ""
+    },
+    {
+      "source": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_scene.frag",
+      "output": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-vulkan/shader-vault/game_scene.frag.spv",
+      "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+      "compile_seconds": 0.135493,
+      "returncode": 0,
+      "status": "compiled",
+      "stdout": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_scene.frag\n",
+      "stderr": "",
+      "sha256": "927c2134d890433521b32663ae67caf9f7c984a09cf409b7564f22109a0f726a",
+      "spirv_validation": "passed",
+      "spirv_validation_output": ""
+    },
+    {
+      "source": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_scene.vert",
+      "output": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-vulkan/shader-vault/game_scene.vert.spv",
+      "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+      "compile_seconds": 0.135464,
+      "returncode": 0,
+      "status": "compiled",
+      "stdout": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/game_scene.vert\n",
+      "stderr": "",
+      "sha256": "d940ae910a82e3afe180603ac9c3a4c1f1646734f0f63fdacf3d036da1719b3e",
+      "spirv_validation": "passed",
+      "spirv_validation_output": ""
+    },
+    {
+      "source": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/particle_update.comp",
+      "output": "/data/data/com.termux/files/home/FLG-OS/runtime/flg-vulkan/shader-vault/particle_update.comp.spv",
+      "compiler": "/data/data/com.termux/files/usr/bin/glslangValidator",
+      "compile_seconds": 0.141507,
+      "returncode": 0,
+      "status": "compiled",
+      "stdout": "/data/data/com.termux/files/home/FLG-OS/flg-vulkan-forge/assets/shaders/particle_update.comp\n",
+      "stderr": "",
+      "sha256": "07984d12b7c8334175f238b91a60ff73b9b0f9717dbf943b6ee9743cdc844c05",
+      "spirv_validation": "passed",
+      "spirv_validation_output": ""
+    }
+  ]
+}

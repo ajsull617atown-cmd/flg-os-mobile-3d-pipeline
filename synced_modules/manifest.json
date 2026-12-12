@@ -1,0 +1,31 @@
+{
+  "name": "build8-baseline",
+  "created": 1796366231.3939793,
+  "files": [
+    {
+      "file": "game_scene.vert",
+      "sha256": "d940ae910a82e3afe180603ac9c3a4c1f1646734f0f63fdacf3d036da1719b3e",
+      "size": 854
+    },
+    {
+      "file": "game_scene.frag",
+      "sha256": "927c2134d890433521b32663ae67caf9f7c984a09cf409b7564f22109a0f726a",
+      "size": 1910
+    },
+    {
+      "file": "game_mobile.frag",
+      "sha256": "b5c240178fb4dabeea28a9395177bc34c2492f680d6c69acf9e57db15485a9f1",
+      "size": 933
+    },
+    {
+      "file": "environment.frag",
+      "sha256": "eb412e6124b5db7ce1b94c5a368c080e3c1bf2670cc6e68cac8ea15656e6fbf1",
+      "size": 1046
+    },
+    {
+      "file": "particle_update.comp",
+      "sha256": "07984d12b7c8334175f238b91a60ff73b9b0f9717dbf943b6ee9743cdc844c05",
+      "size": 896
+    }
+  ]
+}

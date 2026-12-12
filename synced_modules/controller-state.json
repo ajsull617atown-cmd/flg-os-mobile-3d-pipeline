@@ -1,0 +1,10 @@
+{
+  "engine": "FLG-ADAPTIVE-COOLING",
+  "version": "3.0",
+  "screen": "unknown",
+  "game_active": false,
+  "thermal": "warm",
+  "thermal_source": "warm",
+  "last_update": 1796362635.7411785,
+  "gpu_execution_verified": false
+}

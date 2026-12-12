@@ -1,0 +1,13 @@
+{
+  "engine": "FLG-ADAPTIVE-COOLING",
+  "updated": 1796362635.741197,
+  "active_screen": "unknown",
+  "active_game": false,
+  "thermal_level": "warm",
+  "background_workers": 2,
+  "recommended_fps": 30,
+  "pause_nonessential_jobs": false,
+  "allow_new_gpu_work": false,
+  "gpu_verification_required": true,
+  "policy_source": "warm"
+}

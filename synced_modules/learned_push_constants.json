@@ -1,0 +1,6 @@
+{
+  "roughness": 0.323,
+  "max_emit": 2.2,
+  "dark_contrast": 0.05,
+  "scene_prompt": "Learned 3D Method from FLG_MCP_Verified_1080p.png (conf=0.65): roughness=0.323, max_emit=2.2, dark_contrast=0.05"
+}

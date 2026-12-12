@@ -1,0 +1,13 @@
+{
+  "build": "FLG-OS Build 10",
+  "created": 1796366843.4019644,
+  "compile_status": "vulkan-linked",
+  "compile_log": "",
+  "runtime_status": "passed",
+  "runtime_output": "FLG-OS Vulkan Runtime \u2014 Build 10\nFLG Vulkan device: Turnip Adreno (TM) 650\nAPI version: 4206927\nQueue families: 1\nGraphics queue: 1\nCompute queue: 1",
+  "vulkan_header": "/data/data/com.termux/files/usr/include/vulkan/vulkan.h",
+  "vulkan_library": "/data/data/com.termux/files/usr/lib/libvulkan.so",
+  "thermal_bridge": "installed",
+  "graphics_benchmark": "installed",
+  "controller": "updated"
+}

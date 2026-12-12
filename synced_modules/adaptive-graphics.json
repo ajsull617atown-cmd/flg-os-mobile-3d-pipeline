@@ -1,0 +1,16 @@
+{
+  "created": 1796366750.1000955,
+  "profile": "eco",
+  "settings": {
+    "target_fps": 30,
+    "render_scale": 0.6,
+    "particles": 128,
+    "shadows": 0
+  },
+  "reason": "thermal-data-missing-or-hot",
+  "thermal_temperature_c": null,
+  "thermal_source": null,
+  "frame_samples": 0,
+  "mean_frame_ms": null,
+  "mode": "recommendation-only"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FLG Industrial Arena",
+  "version": 1,
+  "renderer": "Vulkan",
+  "shader_language": "GLSL 450",
+  "target": "Turnip Adreno 650",
+  "world": {
+    "type": "procedural-industrial-arena",
+    "background": [0.006, 0.003, 0.008],
+    "accent": [1.0, 0.04, 0.015],
+    "grid": true,
+    "fog": true,
+    "dynamic_lighting": true
+  },
+  "camera": {
+    "type": "perspective",
+    "field_of_view": 75,
+    "near": 0.05,
+    "far": 150.0,
+    "initial_position": [0.0, 2.0, 7.0]
+  },
+  "controls": {
+    "move_forward": "W",
+    "move_backward": "S",
+    "move_left": "A",
+    "move_right": "D",
+    "look": "mouse_or_touch",
+    "jump": "SPACE"
+  },
+  "render_profiles": {
+    "mobile": {
+      "target_fps": 35,
+      "scale": 0.75,
+      "shadows": "medium",
+      "particles": 256
+    },
+    "quality": {
+      "target_fps": 60,
+      "scale": 1.0,
+      "shadows": "high",
+      "particles": 1024
+    }
+  },
+  "shader_sets": {
+    "quality": ["game_scene.vert", "game_scene.frag"],
+    "mobile": ["game_scene.vert", "game_mobile.frag"],
+    "environment": ["game_scene.vert", "environment.frag"],
+    "compute": ["particle_update.comp"]
+  }
+}

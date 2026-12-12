@@ -1,0 +1,32 @@
+{
+  "name": "FLG Vulkan Renderer",
+  "build": 9,
+  "api": "Vulkan",
+  "shader_language": "GLSL 450",
+  "target": "Turnip Adreno 650",
+  "features": [
+    "shader-module-loading",
+    "graphics-pipeline",
+    "compute-pipeline",
+    "depth-buffer",
+    "swapchain-presentation",
+    "camera-matrices",
+    "frame-timing",
+    "thermal-feedback",
+    "shader-version-tracking"
+  ],
+  "required_host_operations": [
+    "create_instance",
+    "select_physical_device",
+    "create_device_and_queues",
+    "create_surface",
+    "create_swapchain",
+    "create_render_pass_or_dynamic_rendering",
+    "create_shader_modules",
+    "create_pipeline_layouts",
+    "create_graphics_pipeline",
+    "record_command_buffers",
+    "submit_and_present",
+    "measure_frame_time"
+  ]
+}

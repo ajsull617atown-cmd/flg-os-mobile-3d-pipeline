@@ -1,0 +1,16 @@
+{
+  "name": "FLG Studio",
+  "appId": "com.factoryline.gamingos.studio",
+  "version": "0.1.0",
+  "engine": "FLG Vulkan Forge",
+  "renderer": "../../renderer/flg_live_game",
+  "scene_format": "flgscene-1",
+  "features": {
+    "scene_authoring": true,
+    "object_transforms": true,
+    "materials": true,
+    "camera_data": true,
+    "animation_tracks": true,
+    "vulkan_viewport": "existing-renderer-foundation"
+  }
+}
